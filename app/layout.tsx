@@ -11,7 +11,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://realtime-chat-app-eight-sable.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://realtime-chat-app-project-81fl.netlify.app"),
   title: "PulseChat • Enterprise Real-Time Messaging & Collaboration",
   description:
     "Ultra-fast WebSockets messaging workstation with multi-channel streams, MongoDB document storage, live presence, and team analytics.",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     title: "PulseChat Enterprise",
     description: "Ultra-fast WebSockets messaging platform for engineering teams.",
     type: "website",
-    url: "https://realtime-chat-app-eight-sable.vercel.app",
+    url: "https://realtime-chat-app-project-81fl.netlify.app",
     siteName: "PulseChat",
   },
   twitter: {
